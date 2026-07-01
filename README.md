@@ -1,6 +1,24 @@
-# 💫 About Me:
-🎓 BCA (AI & Data Science) @ Graphic Era University — graduating 2027<br><br>🔨 I build production-grade full-stack and AI-powered products end to end —<br>from ML pipelines and ensemble classifiers to scalable MERN applications and<br>interactive data platforms. Not prototypes. Actual systems.<br><br>🧠 Current projects: Travelia (travel commerce platform), KubeMini (Kubernetes<br>simulator), DataPilot (AutoML + AI analytics), BreastScan AI (97.4% accuracy<br>ensemble model with Gail Model risk profiling).<br><br>⚙️ Stack: Python · React · Node.js · TypeScript · MongoDB · FastAPI ·<br>Docker · AWS · scikit-learn · Gemini API<br><br>📝 I also write DSA and tech blogs — I believe teaching something is the<br>fastest way to actually understand it.<br><br>⚡ Fun fact: I study Chanakya Niti alongside system design — ancient strategy<br>meets modern engineering.
+# 💫 About Me
 
+🎓 BCA — AI & Data Science @ Graphic Era University `2027`
+
+🔨 I build **production-grade** full-stack and AI-powered systems end to end —
+not tutorials, not clones. Real products with real architecture.
+
+🧠 **What I've shipped:**
+- 🌍 **Travelia** — AI trip planning + travel commerce platform (Node.js · MongoDB · Razorpay · Leaflet)
+- ☸️ **KubeMini** — Interactive Kubernetes control plane simulator (React · TypeScript · Express)
+- 📊 **DataPilot** — AutoML + AI analytics platform with Gemini copilot (Vite · Express · Gemini API)
+- 🩺 **BreastScan AI** — Ensemble ML model · 97.4% accuracy · 0.993 ROC-AUC · Gail Model risk profiling
+
+⚙️ **Stack:**
+`Python` `React` `Node.js` `TypeScript` `MongoDB` `Docker` `AWS` `scikit-learn` `Gemini API`
+
+📝 I write DSA and tech blogs — because teaching something
+is the fastest way to actually understand it.
+
+⚡ **Fun fact:** I study Chanakya Niti alongside system design —
+ancient strategy meets modern engineering.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/shrishti-rawat-581533287) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://in.pinterest.com/shrishtirawatt/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shrishtirawat135@gmail.com) 
